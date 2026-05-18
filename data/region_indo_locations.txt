@@ -1,0 +1,74 @@
+# Indo location keywords (case-insensitive substring match against `Location` field)
+# Format: one keyword per line, # = comment
+# Lines blank or starting with # are ignored.
+
+# Country
+indonesia
+indo
+🇮🇩
+id-jk
+ind
+
+# Major cities
+jakarta
+jkt
+bandung
+bdg
+surabaya
+sby
+medan
+makassar
+semarang
+yogyakarta
+yogya
+jogja
+denpasar
+bali
+balikpapan
+palembang
+pekanbaru
+manado
+padang
+malang
+banjarmasin
+pontianak
+samarinda
+mataram
+batam
+tangerang
+bekasi
+depok
+bogor
+cirebon
+solo
+kediri
+tegal
+salatiga
+kudus
+purwokerto
+lumajang
+banyumas
+cilegon
+dramaga
+
+# Provinces / regions
+jawa
+sumatera
+sumatra
+kalimantan
+sulawesi
+papua
+banten
+aceh
+lombok
+nusa tenggara
+ntt
+ntb
+maluku
+
+# Cultural / ethnic
+sunda
+minang
+batak
+balinese
+javanese

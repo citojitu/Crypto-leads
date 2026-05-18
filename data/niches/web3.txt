@@ -1,0 +1,136 @@
+# Web3 / crypto keywords — matched in bio + name + handle blob
+
+# Core
+web3
+crypto
+cryptocurrency
+blockchain
+defi
+de-fi
+nft
+onchain
+on-chain
+
+# Tx / mint flow
+airdrop
+mint
+testnet
+mainnet
+wallet
+metamask
+phantom
+
+# Chains / L1
+ethereum
+bitcoin
+btc
+eth
+sol
+solana
+bnb
+avax
+ton
+sui
+aptos
+
+# L2 / rollups
+polygon
+arbitrum
+base
+optimism
+l2
+layer2
+layer 2
+rollup
+mantle
+celestia
+movement
+monad
+abstract
+superchain
+
+# Defi/staking
+staking
+liquidity
+validator
+yield
+farming
+tvl
+restaking
+lst
+lrt
+eigenlayer
+
+# Sale / launch
+tge
+ido
+ico
+presale
+launchpad
+
+# Vibes / slang
+wagmi
+gmgn
+degen
+dyor
+hodl
+alpha
+sniper
+sniping
+ape
+buidl
+builder
+hodler
+yapper
+yapping
+shitcoin
+memecoin
+meme coin
+ifoundation
+ambassador
+kol
+
+# Exchanges
+binance
+coinbase
+kucoin
+okx
+bybit
+bitget
+mexc
+indodax
+tokocrypto
+reku
+triv
+pintu
+
+# Trading
+trader
+trading
+spot
+futures
+perp
+leverage
+bullish
+bearish
+
+# Tools / platforms
+galxe
+zealy
+debank
+arkham
+etherscan
+gmgn
+dappradar
+kaito
+
+# Ticker / address patterns
+0x
+contract address
+
+# Common emojis used by crypto bios
+🪂
+💎
+🚀
+🐂
+🐻

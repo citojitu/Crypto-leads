@@ -1,0 +1,2 @@
+# indo-crypto-leads has zero external runtime dependencies — uses Python stdlib only.
+# This file exists for compatibility with `pip install -r requirements.txt`.

@@ -1,0 +1,95 @@
+# Indonesian language signals (matched in bio with space-padding)
+# Match is " <keyword> " in lower-cased " <bio> " — so keywords must be standalone words
+# Format: one keyword per line, no leading/trailing space here (loader handles padding)
+
+# Common particles
+yang
+dan
+atau
+untuk
+dengan
+dari
+nih
+sih
+dong
+lagi
+udah
+belum
+masih
+juga
+cuma
+doang
+
+# Pronouns / address
+gw
+gue
+gua
+aku
+saya
+kamu
+lu
+lo
+kak
+mas
+mbak
+bro
+sis
+bang
+abang
+
+# Slang intensifiers
+banget
+bgt
+mantap
+gokil
+gabut
+mager
+baper
+santuy
+asik
+
+# Negation
+gak
+ga
+nggak
+
+# Cultural laugh / reaction
+wkwk
+kwkwk
+awokwok
+hehe
+
+# Religious / cultural
+alhamdulillah
+insyaallah
+masyaallah
+subhanallah
+astagfirullah
+barakallah
+hamba
+allah
+
+# Common context
+mahasiswa
+kerja
+kuliah
+santri
+ustadz
+kiyai
+
+# Particles
+lah
+gais
+gengs
+yuk
+kuy
+buset
+anjay
+yaudah
+
+# Food anchor (rare but very Indo)
+rendang
+sambal
+bakso
+gudeg
+sate
